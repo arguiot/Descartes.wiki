@@ -1,2 +1,3 @@
 - [Home](https://github.com/arguiot/Descartes/wiki)
 - [Getting Started](https://github.com/arguiot/Descartes/wiki/Getting-Started)
+- [Examples](https://github.com/arguiot/Descartes/wiki/Examples)
