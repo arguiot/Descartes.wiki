@@ -3,4 +3,5 @@
 - [Examples](https://github.com/arguiot/Descartes/wiki/Examples)
 - ## Documentation
      - [Creating the image](https://github.com/arguiot/Descartes/wiki/Creating-the-image)
+     - [Drawing on the image](https://github.com/arguiot/Descartes/wiki/Drawing-on-the-image)
      - [Saving the image](https://github.com/arguiot/Descartes/wiki/Save-the-image)
