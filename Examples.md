@@ -1,6 +1,6 @@
 # Modular Multiplication Around a Circle
 Here, we'll be trying to do something like that:
-![MMOC - 6](https://lucasgruwez.github.io/mmoc/MMOCs/graph-6.svg)
+![MMOC - 6](https://cdn.rawgit.com/arguiot/Descartes/d8abc585/assets/mmoc.png)
 
 Fisrt, let's require all our modules:
 ```js
