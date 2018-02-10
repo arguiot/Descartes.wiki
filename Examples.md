@@ -19,7 +19,7 @@ d.plotF(t.f("x", "x * x") // plot the function
 d.savefig("out.png") // Outputs the function
 ```
 That's what we're getting:
-![f(x)=x^2](https://cdn.rawgit.com/arguiot/Descartes/assets/out.png)
+![f(x)=x^2](https://cdn.rawgit.com/arguiot/Descartes/4243d648/assets/out.png)
 # Modular Multiplication Around a Circle
 > Inspired by [@lucasgruwez](https://github.com/lucasgruwez)
 
