@@ -1,6 +1,7 @@
 - [Home](https://github.com/arguiot/Descartes/wiki)
 - [Getting Started](https://github.com/arguiot/Descartes/wiki/Getting-Started)
 - [Examples](https://github.com/arguiot/Descartes/wiki/Examples)
+- [Developing for Descartes](https://github.com/arguiot/Descartes/wiki/Developing-for-Descartes)
 - ## Documentation
      - [Creating the image](https://github.com/arguiot/Descartes/wiki/Creating-the-image)
      - [Drawing on the image](https://github.com/arguiot/Descartes/wiki/Drawing-on-the-image)
